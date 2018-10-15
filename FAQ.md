@@ -1,0 +1,3 @@
+### I'm getting "Access Denied" message on s3cmd
+
+If you are using the provided [S3 policies](https://github.com/tareq1988/wp-db-backup/wiki/S3-Policies) to configure your s3cmd client, you might get the **Access Denied** message. Don't worry, the client will be able to upload the files without any problem. This is done because of stricter usage policy for that user, the IAM user won't be able to list any directories outside of its assigned bucket or the assigned folder, and won't be able to delete anything either. Keeping security in mind, we restricted the user from doing anything fishy. Even though your site is hacked, the hacker won't be able to list files and delete backups.
